@@ -34,7 +34,6 @@
 
     casks = [
       "brave-browser"
-      "cursor"
       "git-credential-manager"
       "github"
       "handy"

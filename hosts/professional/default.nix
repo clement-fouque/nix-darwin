@@ -27,7 +27,6 @@
       "burp-suite"
       "claude"
       "claude-code"
-      "cursor"
       "docker-desktop"
       "gcloud-cli"
       "github-copilot-app"
@@ -44,7 +43,7 @@
       "/Applications/Google Chrome.app"
       "/Applications/Spotify.app"
       "/Applications/GitHub Desktop.app"
-      "/Applications/Cursor.app"
+      "/Applications/GitHub Copilot.app"
       "/Applications/Visual Studio Code.app"
       "/Applications/Warp.app"
     ];
