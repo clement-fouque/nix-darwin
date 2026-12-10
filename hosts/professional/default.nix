@@ -20,6 +20,7 @@
       "go"
       "node"
       "opentofu"
+      "trufflehog"
     ];
 
     casks = [
@@ -33,6 +34,7 @@
       "google-chrome"
       "keybase"
       "lastpass"
+      "stablyai/orca/orca"
     ];
   };
 
